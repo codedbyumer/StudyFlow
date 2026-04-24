@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #f5f4f0;
+  color: #1a1a18;
+  min-height: 100vh;
+}
+
+:root {
+  --bg: #f5f4f0;
+  --surface: #ffffff;
+  --surface2: #f0efe9;
+  --border: #e2e1db;
+  --text: #1a1a18;
+  --muted: #6b6b62;
+  --accent: #2d5be3;
+  --accent-light: #eef1fd;
+  --green: #1a7a4a;
+  --green-bg: #e8f5ee;
+  --amber: #b35e0a;
+  --amber-bg: #fef3e2;
+  --red: #c0392b;
+  --red-bg: #fdecea;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 10px; }
+
+/* Transitions */
+* { transition-property: background-color, border-color, color, opacity; transition-duration: 0.15s; }
+
+/* Focus */
+input:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
