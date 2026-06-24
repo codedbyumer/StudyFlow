@@ -50,13 +50,4 @@ src/
   index.css           # Global styles + CSS variables
 ```
 
-## 🎥 Video Recording Tips
 
-1. Start on Dashboard — strong first impression
-2. Demo Notes: click through existing notes, edit one live
-3. Demo Tasks: complete a task (checkbox click), add a new one
-4. Demo Insights: scroll slowly to show charts
-5. Demo Cyber Tips: zoom in on one card
-
----
-Built for IFY 2026 Self-Introduction Competition
